@@ -47,6 +47,10 @@
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dimasbotyara&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&locale=en" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=dimasbotyara&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
 ## 🛠 stuff i built
 
 - **[botyaranewtab](https://github.com/dimasbotyara/botyaranewtab)** — local-first customizable new tab page. i use it every single day 🌐
