@@ -43,12 +43,7 @@
 ###
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=dimasbotyara&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&locale=en" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dimasbotyara&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&locale=en" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dimasbotyara&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=dimasbotyara&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&locale=en" /><img height="165" src="https://streak-stats.demolab.com/?user=dimasbotyara&theme=tokyonight&hide_border=true" alt="GitHub Streak" /><img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dimasbotyara&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&locale=en" />
 </p>
 
 ## 🛠 stuff i built
